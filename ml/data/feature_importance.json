@@ -1,0 +1,35 @@
+{
+  "model": "Random Forest",
+  "features": [
+    {
+      "feature": "oldbalanceOrg",
+      "importance": 0.39575914260954714,
+      "percentage": 39.58
+    },
+    {
+      "feature": "newbalanceOrig",
+      "importance": 0.23416055659525886,
+      "percentage": 23.42
+    },
+    {
+      "feature": "amount",
+      "importance": 0.22961442104779886,
+      "percentage": 22.96
+    },
+    {
+      "feature": "step",
+      "importance": 0.05144029417308564,
+      "percentage": 5.14
+    },
+    {
+      "feature": "oldbalanceDest",
+      "importance": 0.048476740842280035,
+      "percentage": 4.85
+    },
+    {
+      "feature": "newbalanceDest",
+      "importance": 0.040548844732029514,
+      "percentage": 4.05
+    }
+  ]
+}

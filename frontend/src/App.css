@@ -238,6 +238,49 @@ th {
   color: #f87171;
 }
 
+.model-metrics {
+  margin-bottom: 30px;
+}
+
+.metric-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.metric-card {
+  text-align: center;
+  padding: 20px 10px;
+}
+
+.metric-card p {
+  font-size: 14px;
+}
+
+.metric-card h2 {
+  color: #38bdf8;
+  font-size: 27px;
+  margin-bottom: 5px;
+}
+
+.test-info {
+  color: #94a3b8;
+  margin-top: 20px;
+}
+
+@media (max-width: 900px) {
+  .metric-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 500px) {
+  .metric-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
 .graph-container {
   width: 100%;
   height: 600px;

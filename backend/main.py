@@ -1,3 +1,4 @@
+import json
 import os
 from datetime import datetime, timezone
 from functools import lru_cache
@@ -255,3 +256,29 @@ def get_transaction_graph():
         "nodes": nodes,
         "edges": edges,
     }
+
+
+@app.get("/model/feature-importance")
+def get_feature_importance():
+    file_path = ROOT / "ml" / "data" / "feature_importance.json"
+
+    if not file_path.exists():
+        return {"error": "Feature importance file not found"}
+
+    with open(file_path, "r") as file:
+        data = json.load(file)
+
+    return data
+
+
+@app.get("/model/metrics")
+def get_model_metrics():
+    file_path = ROOT / "ml" / "data" / "baseline_metrics.json"
+
+    if not file_path.exists():
+        return {"error": "Model metrics file not found"}
+
+    with open(file_path, "r") as file:
+        data = json.load(file)
+
+    return data

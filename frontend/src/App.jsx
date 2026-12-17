@@ -1,4 +1,6 @@
 import { useEffect, useState } from 'react'
+import FeatureImportance from './FeatureImportance'
+import ModelMetrics from './ModelMetrics'
 import TransactionGraph from './TransactionGraph'
 import './App.css'
 
@@ -206,6 +208,9 @@ function App() {
 
       {/* Phase 8: Transaction Network Graph */}
       <TransactionGraph />
+
+      <ModelMetrics />
+      <FeatureImportance />
 
     </div>
   )
