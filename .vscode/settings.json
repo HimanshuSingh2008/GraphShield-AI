@@ -1,3 +1,14 @@
 {
-    "python.terminal.useEnvFile": true
+    "python.terminal.useEnvFile": true,
+    "cSpell.words": [
+        "SUPABASE_KEY",
+        "SUPABASE_URL",
+        "supabase",
+        "dotenv",
+        "oldbalanceOrg",
+        "newbalanceOrig",
+        "oldbalanceDest",
+        "newbalanceDest",
+        "predict_proba"
+    ]
 }
